@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: General sans;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+.main{
+    width: 100%;
+    background-color: #000000;
+}
+
+.hero{
+    width: 100%;
+    min-height: 100vh;
+}
+
+.nav{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+    color: #fff;
+}
+.nav a{
+    text-decoration: none;
+    font-size: 18px;
+    color: #fff;
+    font-weight: 600;
+}
+.nav h4{
+text-transform: uppercase;
+}
+
+.head{
+    color: #A3A3A3;
+    line-height: 1;
+}
+
+.head h1{
+    font-size: 10vw;
+    text-transform: uppercase;
+    margin-left: 40px;
+}
+.block{
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+}
+.head .block h1{
+    margin-left: 200px;
+}
+.block h5{
+    width: 100%;
+    margin-top: 10px;
+text-transform: uppercase;
+font-size: 16px;
+color: #fff;
+font-weight: 600;
+}
+.bound{
+    margin-left: 710px;
+}
+
+.left{
+    margin-top: 150px;
+}
+.left h5{
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 1.19vw;
+    font-weight: 500;
+    text-align: right;
+    margin-right: 50px;
+}
+
+.footer{
+    margin-top: 30px;
+    display: flex;
+    height: fit-content;
+    justify-content: space-between;
+    padding: 0px 40px;
+}
+
+.footer a{
+    text-decoration: none;
+    font-size: 17px;
+    width: 270px;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.second{
+    margin-right: 170px;
+}
+
+.icons{
+    height: fit-content;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    color: #000000;
+}
+.right1{
+    background-color: #AAAAAA;
+    font-size: 22px;
+    border-radius: 50%
+}
+.left1{
+    background-color: #AAAAAA;
+    font-size: 22px;
+    border-radius: 50%;
+}
+
+.second1{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #000000;
+}
+.movehead{
+    margin-top: 200px;
+
+}
+.move{
+    width: 85%;
+    border-top: 1px solid #A3A3A3;
+    color: #A3A3A3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 30px;
+    padding: 40px 50px;
+    position: relative;
+}
+.move h1{
+    width: 100%;
+    font-size: 6vw;
+    text-transform: uppercase;
+}
+
+.move h5{
+    font-size: 20px;
+    color: #ffff;
+}
+
+.bottom{
+    border-bottom: 1px solid #A3A3A3;
+     width: 85%;
+    margin-left: 30px;
+}
+
+.third{
+    width: 100%;
+    min-height: 100vh;
+}
+
+.bttn{
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.bttn button{
+    width: 150px;
+    height: 30px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    background-color: #000000;
+    color: #ffffff;
+    border: 1px solid #fff;
+    cursor: pointer;
+}
+
+.bttn button:hover{
+    background-color: #ffff;
+    color: #000000;
+    transition: all ease 0.5s;
+}
+
+.move img{
+    height: 400px;
+    width: 400px;
+    position: absolute;
+    opacity: 0;
+}
+
+.pictext{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+        margin-left: 500px;
+        gap: 40px;
+        margin-top: 180px;
+}
+.pictext img{
+    height: 200px;
+}
+
+.pictext p{
+    color:  #fff;
+    width: 50%;
+    font-size: 17px;
+
+}
+
+.bttn2{
+    width: 10px;
+    margin-left: 63%;
+}
+
+.oopssubs{
+    color: #fff;
+    margin-top: 100px;
+    padding-left: 50px;
+}
+
+.oopssubs h3{
+    color: #A3A3A3;
+    font-size: 17px;
+}
+.oopssubs h4{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer2{
+    width: 100%;
+    height: 10vh;
+    background-color: #000000;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 240px;
+    padding: 0px 50px;
+}
+
+
+.footer2 h1{
+   font-size: 15px;
+}
+
+.footerleft1{
+    display: flex;
+    gap: 30px;
+}
+
+.footerleft2{
+    display: flex;
+    gap: 30px;
+    text-transform: uppercase;
+}
+
+.crusor{
+    height: 10px;
+    width: 10px;
+    background-color: #ffffff;
+    border-radius: 50%;
+   position: absolute;
+   z-index: 999999;
+   transition: all cubic-bezier(0.19, 1, 0.22, 1) 1s;
+   mix-blend-mode: difference;
+}
+
+
+/* .maintext{
+    overflow: hidden;
+}
+.block{
+    overflow: hidden;
+} */
+.bound3{
+    margin-left: 1000px;
+}
+.bounding{
+    width: fit-content;
+    overflow: hidden;
+}
+.boundingelm{
+    transform: translatey(200%);
+}
